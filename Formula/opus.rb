@@ -1,25 +1,25 @@
 class Opus < Formula
   desc "Keyboard-driven terminal client for Opus project management"
-  homepage "https://github.com/FacileStudio/opus-cli"
-  version "0.9.2"
+  homepage "https://forge.facile.studio/FacileStudio/Opus"
+  version "2.44.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/FacileStudio/opus-cli/releases/download/v0.9.2/opus_0.9.2_darwin_arm64.tar.gz"
-      sha256 "6ab4cf40cc1b8539610a1d2e83e4ba3baaa846e6fba9dd3c1473cf7eadd5fd7d"
+      url "https://forge.facile.studio/FacileStudio/Opus/releases/download/v2.44.0/opus_2.44.0_darwin_arm64.tar.gz"
+      sha256 "1139692bd3b159c4c7db0d039b0fa4f52e9de0e9c5b726c2b04c202ea9ab7536"
     else
-      url "https://github.com/FacileStudio/opus-cli/releases/download/v0.9.2/opus_0.9.2_darwin_amd64.tar.gz"
-      sha256 "75bc5449c27f27b58b9b4d0f545148dc998b8a2e65bb708d9337aed297ce0daf"
+      url "https://forge.facile.studio/FacileStudio/Opus/releases/download/v2.44.0/opus_2.44.0_darwin_amd64.tar.gz"
+      sha256 "ab3ce5bf974e75003547138b854701fed67934d3038928b6864953579af69104"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/FacileStudio/opus-cli/releases/download/v0.9.2/opus_0.9.2_linux_amd64.tar.gz"
-      sha256 "99e680c606c41d93898f364940cb9813f70fa0354367895dd51a59145996806a"
+      url "https://forge.facile.studio/FacileStudio/Opus/releases/download/v2.44.0/opus_2.44.0_linux_amd64.tar.gz"
+      sha256 "3f78923c06218389fdbc9bf8478485d72446c57f08f41aa812d03f2362a103a6"
     else
-      url "https://github.com/FacileStudio/opus-cli/releases/download/v0.9.2/opus_0.9.2_linux_arm64.tar.gz"
-      sha256 "0e63e4fab2519cf6457e7de52ecf0a67a94d11df833224c8e026b3c688200d23"
+      url "https://forge.facile.studio/FacileStudio/Opus/releases/download/v2.44.0/opus_2.44.0_linux_arm64.tar.gz"
+      sha256 "0a99527d03ab3242a823fa64df621049649bde9c735f6e582519885ad7065ae1"
     end
   end
 
