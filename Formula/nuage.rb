@@ -1,25 +1,25 @@
 class Nuage < Formula
   desc "Sync daemon and terminal client for Nuage, the self-hosted cloud storage"
-  homepage "https://github.com/FacileStudio/nuage-cli"
-  version "0.12.1"
+  homepage "https://forge.facile.studio/FacileStudio/Nuage"
+  version "0.24.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/FacileStudio/nuage-cli/releases/download/v0.12.1/nuage_0.12.1_darwin_arm64.tar.gz"
-      sha256 "5ec843420318cf68f732359358b9e9f7e4e036553d6b95e94219cb56b923a125"
+      url "https://forge.facile.studio/FacileStudio/Nuage/releases/download/v0.24.0/nuage_0.24.0_darwin_arm64.tar.gz"
+      sha256 "fa2b9d8940a3cdd6608a7c12580f3c349e64e7c1b878fb5b104e18c8160e1914"
     else
-      url "https://github.com/FacileStudio/nuage-cli/releases/download/v0.12.1/nuage_0.12.1_darwin_amd64.tar.gz"
-      sha256 "45be92a2d6c9be9cee90fb36472f1f368b3fd338e6dc228ecc25d6296262b901"
+      url "https://forge.facile.studio/FacileStudio/Nuage/releases/download/v0.24.0/nuage_0.24.0_darwin_amd64.tar.gz"
+      sha256 "a30f15cabeb639ae414909f6aad33e9636844ff4805698d8ca6b1912e849b6df"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/FacileStudio/nuage-cli/releases/download/v0.12.1/nuage_0.12.1_linux_amd64.tar.gz"
-      sha256 "e2fdfa027b0f21d7dd8743eb7cea8d908ddc55a00f1214dafd3d210744f97bc8"
+      url "https://forge.facile.studio/FacileStudio/Nuage/releases/download/v0.24.0/nuage_0.24.0_linux_amd64.tar.gz"
+      sha256 "0e7537b254f9e96821244e5e76d9d368e980cf05340e59d2f400518938788382"
     else
-      url "https://github.com/FacileStudio/nuage-cli/releases/download/v0.12.1/nuage_0.12.1_linux_arm64.tar.gz"
-      sha256 "70d665f161efcfac695b41437da7ac4a378085d13c79a9a674799f7e42d52ffa"
+      url "https://forge.facile.studio/FacileStudio/Nuage/releases/download/v0.24.0/nuage_0.24.0_linux_arm64.tar.gz"
+      sha256 "b3ddc222ba660dc11b82f3cb32bb77aeb239d9f4390b2f88f3706ee5cc9d69c4"
     end
   end
 
